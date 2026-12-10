@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="170" viewBox="0 0 490 170" role="img" aria-label="DSTools">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#b9a7ff" stop-opacity="0.34"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#b9a7ff" stop-opacity="0"/><stop offset=".5" stop-color="#b9a7ff"/><stop offset="1" stop-color="#b9a7ff" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect x="0" y="0" width="490" height="170" rx="16"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="490" height="170" fill="#161b22"/>
+<circle cx="450" cy="10" r="95" fill="url(#g)"><animate attributeName="r" values="80;110;80" dur="6s" begin="-5.5s" repeatCount="indefinite"/></circle>
+<rect x="-300" y="166" width="300" height="2" fill="url(#s)"><animate attributeName="x" values="-300;490" dur="5s" begin="-4.0s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="489" height="169" rx="16" fill="none" stroke="#30363d"/>
+<circle cx="40" cy="38" r="14" fill="#b9a7ff" fill-opacity=".14"/><text x="40" y="43" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="15" fill="#b9a7ff">D</text>
+<text x="64" y="44" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="22" fill="#e6edf3">DSTools</text>
+<text x="462" y="44" text-anchor="end" font-family="'SF Mono', 'DM Mono', Menlo, Consolas, monospace" font-size="12" fill="#b9a7ff">↗</text>
+<text x="28" y="104" font-family="-apple-system, 'Segoe UI', 'DM Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Guide and base-builder for Don't Starve Together.</text>
+<circle cx="32" cy="146" r="3.5" fill="#b9a7ff"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<text x="44" y="150" font-family="'SF Mono', 'DM Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">TypeScript</text>
+</svg>
