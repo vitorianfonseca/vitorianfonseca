@@ -16,5 +16,5 @@ I'm Vitória — 19, dreamer, and currently a Computer Engineering student at Po
 - Once spent 30 minutes debugging... just to realize I forgot to save the file. Classic. 🤦‍♀️  
 - My playlists are carefully curated to match every coding mood — from “focus mode” to “fix-this-now panic” 🎶
   
-<img width="2000" height="2000" alt="octocat-1789553392978" src="https://github.com/user-attachments/assets/ea684509-3ed1-4410-b7a8-17af7cc70585" />
+
 
