@@ -1,49 +1,53 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Vitória Fonseca — Computer Engineering student" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Vitória Fonseca — Computer Engineering student" width="100%">
+</picture>
 
-<br/>
+Computer Engineering at Politécnico de Leiria · Leiria, Portugal
 
-<a href="https://vf-portfolio.vercel.app"><img src="https://img.shields.io/badge/portfolio-vf--portfolio.vercel.app-fb7185?style=for-the-badge&labelColor=2d2a26" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/vitoriafonseca"><img src="https://img.shields.io/badge/linkedin-vitoriafonseca-c4b5fd?style=for-the-badge&labelColor=2d2a26" alt="LinkedIn"/></a>
-<a href="mailto:hello@vitoriafonseca.dev"><img src="https://img.shields.io/badge/email-say%20hello-fce7ef?style=for-the-badge&labelColor=2d2a26" alt="Email"/></a>
+[Portfolio](https://vf-portfolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vitoriafonseca) &nbsp;·&nbsp; [Email](mailto:hello@vitoriafonseca.dev)
 
 </div>
 
-<br/>
+<br>
 
-<img src="assets/terminal.svg" alt="whoami" width="100%"/>
+## Selected work
 
-<br/>
+| | |
+|:--|:--|
+| **[Unidesk](https://github.com/vitorianfonseca/vf-unidesk)** | Productivity app for students: tasks, notes and study planning. |
+| **[Lume](https://github.com/vitorianfonseca/Lume)** | Personal finance app in SwiftUI and SwiftData, designed in pt-PT. |
+| **[ECHO](https://github.com/vitorianfonseca/echo-valocoach)** | Desktop Valorant coaching workspace for Windows and macOS. |
+| **[Swipe Música](https://github.com/vitorianfonseca/swipe-musica)** | Tinder-style music swipe with 10s hooks and mood playlists. |
+| **[Leiri Agenda](https://github.com/vitorianfonseca/vf-leiriagenda)** | Scheduling web app. |
+| **[DSTools](https://github.com/vitorianfonseca/dst-tools)** | Guide and base-builder for Don't Starve Together. |
 
-### ✦ Selected work
+<br>
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/vitorianfonseca/vf-unidesk"><img src="assets/project-vf-unidesk.svg" alt="Unidesk"/></a></td>
-<td width="50%"><a href="https://github.com/vitorianfonseca/Lume"><img src="assets/project-Lume.svg" alt="Lume"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/vitorianfonseca/echo-valocoach"><img src="assets/project-echo-valocoach.svg" alt="ECHO"/></a></td>
-<td width="50%"><a href="https://github.com/vitorianfonseca/swipe-musica"><img src="assets/project-swipe-musica.svg" alt="Swipe Música"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/vitorianfonseca/vf-leiriagenda"><img src="assets/project-vf-leiriagenda.svg" alt="Leiri Agenda"/></a></td>
-<td width="50%"><a href="https://github.com/vitorianfonseca/dst-tools"><img src="assets/project-dst-tools.svg" alt="DSTools"/></a></td>
-</tr>
-</table>
+## Stack
 
-### ✦ Stack
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Frontend: React, Next.js, TypeScript, Tailwind, Vue. Backend: Node.js, Laravel, Java, PostgreSQL, Prisma. Mobile and design: Swift, SwiftUI, Figma." width="100%">
+</picture>
+</div>
 
-<img src="assets/stack.svg" alt="React · Next.js · TypeScript · Tailwind · Node.js · PostgreSQL · Laravel · Vue · Java · Swift · Figma" width="100%"/>
+<br>
 
-### ✦ Fun facts
+## Beyond the code
 
-- ☕ A cappuccino a day… keeps the bugs away (or at least makes them easier to deal with).
-- 🌙 Most of my best ideas happen at the most inconvenient times (hello, 3 AM coding).
-- 🤦‍♀️ Once spent 30 minutes debugging… just to realise I forgot to save the file. Classic.
-- 🎧 Playlists curated for every mood — from "focus mode" to "fix-this-now panic".
+☕ A cappuccino a day keeps the bugs away.  
+🌙 Most of my best ideas arrive around 3 AM.  
+🎧 Playlists for every mood, from "focus mode" to "fix-this-now panic".
 
-<br/>
+<br>
 
-<img src="assets/footer.svg" alt="Dream big and make it happen." width="100%"/>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Dream big and make it happen." width="100%">
+</picture>
+</div>
