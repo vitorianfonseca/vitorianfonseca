@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Thanks for stopping by">
+<defs><clipPath id="k"><rect width="1000" height="120" rx="22"/></clipPath><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#fce7ef"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+<g clip-path="url(#k)"><rect width="1000" height="120" fill="#2d2a26"/>
+<path d="M0 70 Q125 40 250 70 T500 70 T750 70 T1000 70 T1250 70 V120 H0Z" fill="#fb7185" fill-opacity=".14"><animateTransform attributeName="transform" type="translate" values="0 0;-250 0" dur="8s" repeatCount="indefinite"/></path>
+<path d="M0 86 Q125 62 250 86 T500 86 T750 86 T1000 86 T1250 86 V120 H0Z" fill="#c4b5fd" fill-opacity=".14"><animateTransform attributeName="transform" type="translate" values="-250 0;0 0" dur="11s" repeatCount="indefinite"/></path>
+<text x="500" y="52" text-anchor="middle" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="url(#t)">Dream big and make it happen.<animate attributeName="opacity" values=".7;1;.7" dur="4s" repeatCount="indefinite"/></text>
+<text x="500" y="76" text-anchor="middle" font-family="DM Mono, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="3" fill="#9a928a">THANKS FOR STOPPING BY ✦</text></g>
+<rect x=".5" y=".5" width="999" height="119" rx="22" fill="none" stroke="#fb7185" stroke-opacity=".25"/></svg>
