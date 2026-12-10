@@ -5,18 +5,18 @@
   <img src="assets/header-light.svg" alt="Vitória Fonseca — Computer Engineering student" width="100%">
 </picture>
 
-<a href="https://vf-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/vitoriafonseca"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:hello@vitoriafonseca.dev"><b>Email</b></a>
+<a href="https://vf-portfolio.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/vitoriafonseca">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@vitoriafonseca.dev">Email</a>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg">
-  <img src="assets/code-light.svg" alt="about.ts" >
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" alt="About me" >
 </picture>
 
 <br><br>
 
-### ✦ Selected work
+<sub><b>SELECTED WORK</b></sub>
 
 <table>
 <tr><td width="50%"><a href="https://github.com/vitorianfonseca/vf-unidesk"><picture>
@@ -44,19 +44,12 @@
 
 <br>
 
-### ✦ Stack
+<sub><b>TOOLS</b></sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" alt="Tech stack" width="100%">
 </picture>
-
-<br>
-
-### ✦ Beyond the code
-
-☕ A cappuccino a day keeps the bugs away &nbsp;·&nbsp; 🌙 My best ideas arrive around 3 AM<br>
-🎧 Playlists for every mood, from "focus mode" to "fix-this-now panic"
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">

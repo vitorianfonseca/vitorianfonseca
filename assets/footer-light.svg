@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-label="Dream big and make it happen.">
-<path d="M0 84 Q125 56 250 84 T500 84 T750 84 T1000 84 T1250 84 V130 H0Z" fill="#d6336c" fill-opacity=".12"><animateTransform attributeName="transform" type="translate" values="0 0;-250 0" dur="9s" repeatCount="indefinite"/></path>
-<path d="M0 100 Q125 76 250 100 T500 100 T750 100 T1000 100 T1250 100 V130 H0Z" fill="#8b5cf6" fill-opacity=".14"><animateTransform attributeName="transform" type="translate" values="-250 0;0 0" dur="12s" repeatCount="indefinite"/></path>
-<text x="500" y="52" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#1f2328">Dream big and make it happen.<animate attributeName="opacity" values=".65;1;.65" dur="5s" repeatCount="indefinite"/></text>
-<text x="500" y="76" text-anchor="middle" font-family="'SF Mono', 'DM Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="4" fill="#656d76">THANKS FOR STOPPING BY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Dream big and make it happen.">
+<line x1="500" y1="22" x2="500" y2="22" stroke="#dccdb8" stroke-width="1.2"><animate attributeName="x1" values="500;400;400;500" keyTimes="0;.3;.8;1" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="500;600;600;500" keyTimes="0;.3;.8;1" dur="12s" repeatCount="indefinite"/></line>
+<path d="M500 19 L503 22 L500 25 L497 22Z" fill="#a85d44" opacity="1"/>
+<text x="500" y="72" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-style="italic" font-size="23" fill="#3f3027">Dream big and make it happen.<animate attributeName="opacity" values=".75;1;.75" dur="7s" repeatCount="indefinite"/></text>
+<text x="500" y="100" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="5" fill="#8a7561">THANKS FOR STOPPING BY</text>
 </svg>
